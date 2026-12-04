@@ -10,6 +10,7 @@
 | [#3](https://github.com/CSSE417-AI-Apps/W2627-Git-Workflow-Team-04-Baymax/pull/3) | Podcast proposals (NBA) | SanilKM | rhit-kennym1, rhit-sundarpk |
 | [#4](https://github.com/CSSE417-AI-Apps/W2627-Git-Workflow-Team-04-Baymax/pull/4) | Podcast proposals | rhit-kennym1 | rhit-sundarpk, SanilKM |
 | [#5](https://github.com/CSSE417-AI-Apps/W2627-Git-Workflow-Team-04-Baymax/pull/5) | Podcast proposals | rhit-sundarpk | SanilKM, rhit-kennym1 |
+| [#6](https://github.com/CSSE417-AI-Apps/W2627-Git-Workflow-Team-04-Baymax/pull/6) | Podcast proposals | rhit-vuyyurm | SanilKM, rhit-kennym1 |
 
 Our Part 5 documents PRs are #3, #4 and #5, one podcast-proposal file in [podcasts/](podcasts/) per teammate.
 
