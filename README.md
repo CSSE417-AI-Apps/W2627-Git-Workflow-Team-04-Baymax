@@ -1,6 +1,6 @@
 # W2627-Git-Workflow-Team-04-Baymax
 
-**Team 04 (Baymax):** SanilKM, rhit-kennym1, rhit-sundarpk
+**Team 04 (Baymax):** SanilKM, rhit-kennym1, rhit-sundarpk, rhit-vuyyurm
 
 ## Merged pull requests
 
